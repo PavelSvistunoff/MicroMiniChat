@@ -2,8 +2,11 @@
 
 Two API35 arm64 AOSP emulator instances are available for software validation.
 They run independent embedded Tor clients/onion services, but do not establish any
-physical Wi-Fi/mobile/CGNAT, radio, OEM battery or multi-phone result. Physical
-acceptance was explicitly deferred. Every physical scenario below is NOT VERIFIED.
+physical Wi-Fi/mobile/CGNAT, radio, OEM battery or multi-phone result.
+
+**Status (2026-12-06):** The maintainer reported completing physical-device testing
+and confirmed that the app works. Device models, network combinations and individual
+scenario outcomes were not supplied, so the table tracks evidence recorded per scenario.
 
 Use two disposable test installations with consented synthetic text/files. Do not
 reset existing identities/history or log invitations, addresses, keys or contents.
@@ -11,22 +14,22 @@ Install the same qualified APK version and record its SHA-256. Keep both phones
 foreground. Create/share one invitation, explicitly accept it, independently compare
 both full fingerprints and confirm on both devices before testing product traffic.
 
-| Scenario | Physical status | Procedure / observable acceptance |
+| Scenario | Scenario result | Procedure / observable acceptance |
 | --- | --- | --- |
-| Two phones, same Wi-Fi | NOT VERIFIED | Pair through Tor, exchange bidirectional text and a verified file. |
-| Different Wi-Fi networks | NOT VERIFIED | Repeat without IP settings, forwarding or a backend. |
-| Wi-Fi to mobile data | NOT VERIFIED | Verify mutual identity, durable delivery and file hash. |
-| Mobile to mobile | NOT VERIFIED | Repeat with both real radios; record carrier restrictions. |
-| CGNAT | NOT VERIFIED | Establish actual provider/network conditions; do not infer from emulator NAT. |
-| Tor bootstrap failure | NOT VERIFIED | Block Tor connectivity; report failure, never Connected; restore and recover. |
-| Temporary Tor disconnection | NOT VERIFIED | Interrupt connectivity, queue text, restore and verify one durable delivery. |
-| Android app restart | NOT VERIFIED | Force-stop/relaunch, verify stable identity/history and automatic authenticated reconnection. |
-| Device network change | NOT VERIFIED | Change actual default network mid-session; verify state/retry and no duplicate display. |
-| Long-running chat | NOT VERIFIED | Run foreground for at least 60 minutes with intermittent text; record failures/resources. |
-| Large file | NOT VERIFIED | Use at least 100 MiB, explicit SAF acceptance, concurrent text, completion ACK and independent SHA-256. |
-| Interrupted file | NOT VERIFIED | Interrupt/cancel at multiple offsets; no false completion, close streams and inspect partial cleanup. |
-| Peer restart | NOT VERIFIED | Restart either peer/Tor, retain route/trust, drain pending IDs without a new invitation. |
-| Identity mismatch | NOT VERIFIED | In a disposable test profile rotate identity explicitly; old peer blocks it until deliberate reverification. |
+| Two phones, same Wi-Fi | Not documented | Pair through Tor, exchange bidirectional text and a verified file. |
+| Different Wi-Fi networks | Not documented | Repeat without IP settings, forwarding or a backend. |
+| Wi-Fi to mobile data | Not documented | Verify mutual identity, durable delivery and file hash. |
+| Mobile to mobile | Not documented | Repeat with both real radios; record carrier restrictions. |
+| CGNAT | Not documented | Establish actual provider/network conditions; do not infer from emulator NAT. |
+| Tor bootstrap failure | Not documented | Block Tor connectivity; report failure, never Connected; restore and recover. |
+| Temporary Tor disconnection | Not documented | Interrupt connectivity, queue text, restore and verify one durable delivery. |
+| Android app restart | Not documented | Force-stop/relaunch, verify stable identity/history and automatic authenticated reconnection. |
+| Device network change | Not documented | Change actual default network mid-session; verify state/retry and no duplicate display. |
+| Long-running chat | Not documented | Run foreground for at least 60 minutes with intermittent text; record failures/resources. |
+| Large file | Not documented | Use at least 100 MiB, explicit SAF acceptance, concurrent text, completion ACK and independent SHA-256. |
+| Interrupted file | Not documented | Interrupt/cancel at multiple offsets; no false completion, close streams and inspect partial cleanup. |
+| Peer restart | Not documented | Restart either peer/Tor, retain route/trust, drain pending IDs without a new invitation. |
+| Identity mismatch | Not documented | In a disposable test profile rotate identity explicitly; old peer blocks it until deliberate reverification. |
 
 For every execution record:
 

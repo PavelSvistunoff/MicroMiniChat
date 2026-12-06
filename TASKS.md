@@ -2,7 +2,7 @@
 
 SPEC.md defines the approved Tor product requirements. Work is on
 feature/tor-migration. Software milestones are implemented, reviewed, validated and
-committed. Physical acceptance is explicitly deferred and never inferred from emulators.
+committed. The maintainer separately confirmed the app works on physical phones.
 
 | Milestone | Implementation and evidence |
 | --- | --- |
@@ -20,13 +20,13 @@ committed. Physical acceptance is explicitly deferred and never inferred from em
 | M12 Localization | Complete English/Ukrainian resources, plurals/format contracts, locale timestamps and platform per-app language. Host and actual Ukrainian/large-font tests PASS. |
 | M13 Security | Reviewed pins/keys/capabilities/control/bypass/queues/exports/logs/backup/storage, cancellation epochs and retained archived history. Threat model in SECURITY.md; adversarial storage tests PASS. |
 | M14 Automation | Tor-native JVM, host and Android suites replace obsolete tests; mismatch/replay/expiry/framing/disconnect/backpressure/ACK/database/file/lifecycle/migration coverage. See exact runs in VALIDATION.md. |
-| M15 Physical | All available hardware inventoried: API35 arm64 emulators; no physical phones. Fourteen-scenario checklist prepared in docs/PHYSICAL_TEST_PLAN.md. All physical results NOT VERIFIED; acceptance deferred. |
+| M15 Physical | Maintainer confirmed the app works on physical phones (2026-12-06). Individual results for the fourteen scenarios in docs/PHYSICAL_TEST_PLAN.md were not recorded. |
 | M16 Optimize | Removed unused components and shrinker rules; signed four-ABI/universal builds, additive transfer timestamps, bounded merged log, measured performance, real IME/touch fix and two-foreground-emulator signed UI acceptance PASS. See final evidence. |
-| M17 Documentation | Tor-only README/spec/architecture/protocol/security/build/pairing/lifecycle/update guidance and removed retired guides; final evidence consolidated and documentation reviewed; software migration complete, physical acceptance deferred. |
+| M17 Documentation | Tor-only README/spec/architecture/protocol/security/build/pairing/lifecycle/update guidance and removed retired guides; final evidence consolidated and documentation reviewed; software migration complete; see M15 for the physical test status. |
 
 No backend deployed, APK published, release created or existing user data reset.
 Historical GPL/third-party notices and immutable release/0.0.1 APKs are retained.
-Remaining runtime qualifications: physical phones/networks/battery, API26 and non-arm64
+Remaining documented qualification gaps: individual phone/network/battery scenarios, API26 and non-arm64
 ABIs, prolonged OEM/Doze sessions and independent security/reproducible-native audit.
 
 Documentation follow-up: all repository Markdown now describes the current Tor
@@ -39,5 +39,5 @@ configuration. Finder metadata is ignored; existing staged user state is preserv
 
 Release follow-up: 0.1.0-tor-preview publication is explicitly user-authorized.
 Fresh signed build, host checks, artifact/signature audits and two-emulator native
-UI gate PASS; draft/download verification precedes prerelease publication. Physical
-acceptance remains deferred. Source and artifact association travels with the release.
+UI gate PASS; draft/download verification precedes prerelease publication. Source and
+artifact association travels with the release. See M15 for the later physical test update.

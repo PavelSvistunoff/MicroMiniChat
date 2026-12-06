@@ -5,9 +5,9 @@ TLS 1.3. No account, backend, manual network configuration or extra Tor app.
 Native terminal-style interface; English and Ukrainian; local message history,
 durable delivery acknowledgments, offline local queue and consented file streaming.
 
-**0.1.0-tor-preview.** Tor is the only product transport. Physical-phone/network
-acceptance remains NOT VERIFIED; see [validation](docs/VALIDATION.md) and the
-[physical checklist](docs/PHYSICAL_TEST_PLAN.md). Historical 0.0.1 APKs are a different,
+**0.1.0-tor-preview.** Tor is the only product transport. The maintainer confirmed that the app works on physical phones.
+See [validation](docs/VALIDATION.md) and the [physical checklist](docs/PHYSICAL_TEST_PLAN.md)
+for the distinction between that confirmation and individually documented scenarios. Historical 0.0.1 APKs are a different,
 obsolete architecture and are not Tor builds.
 
 ## Install and pair

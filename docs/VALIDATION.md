@@ -1,8 +1,10 @@
 # Tor validation evidence
 
 Implementation/qualification commit: 4cb3492; documentation completion: bc18534.
-Physical acceptance remains deferred. These results distinguish actual execution
-from unavailable hardware and do not imply universal connectivity or an audit.
+**Physical-device update (2026-12-06):** The maintainer reported completing physical
+phone testing and confirmed that the app works. Device, network and per-scenario
+results were not recorded in this report. The evidence below describes the
+original emulator qualification and does not imply universal connectivity or an audit.
 
 A first Tor-only 22-test run had one initial connection setup failure after 128.9s;
 21 passed. The reconnect case passed after 483.7s including initial pairing/restart.
@@ -141,9 +143,9 @@ checksums are app/build/TOR_SHA256SUMS. APKs stay ignored/local and are not publ
 
 ### Remaining acceptance limits
 
-All physical checklist scenarios remain NOT VERIFIED. API26 and non-arm64 runtime,
-real Wi-Fi/mobile/CGNAT/handover, long OEM/Doze sessions, physical large files and
-idle battery/radio consumption require hardware. Tor availability/latency varies;
+The maintainer confirmed the app works on physical phones. Per-scenario evidence
+for API26 and non-arm64 runtime, network combinations and handover, long OEM/Doze
+sessions, large files, and idle battery/radio consumption is not recorded here. Tor availability/latency varies;
 keep both apps foreground. No push, permanent background execution, terminated-app
 incoming delivery, file resume, QR scanner or anonymity/independent-audit guarantee.
 Native source-to-binary reproducibility and newer Tor core fixes remain upstream

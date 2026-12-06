@@ -76,5 +76,6 @@ historical tracked artifact directory has a generated-file exception.
 5. Download the draft assets and verify each byte count/hash plus all checksums
    against local qualified files. Only then publish with prerelease status retained.
 
-The resulting release is a preview with the physical checklist still unverified.
+The release remains a preview. The maintainer later confirmed the app works on
+physical phones; see [validation](VALIDATION.md) for the scope of that confirmation.
 GitHub release notes and attached SOURCE.json identify the published source/assets.
